@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
+.env.*
+
+# Local data and experiment artifacts
+data/
+mlruns/
+*.pkl
+*.parquet
+*.bin
+*.h5
+*.hdf5
+
+# Logs
+*.log
+logs/
+
+# Temporary/debug outputs
+outputs/
+reports/
